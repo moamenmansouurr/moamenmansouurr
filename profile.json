@@ -1,0 +1,306 @@
+{
+  "name": "Moamen Abdelfatah",
+  "initials": "MA",
+  "title": "Full Stack Developer & SaaS Systems Engineer",
+  "site": "moamenmansour.vercel.app",
+  "phrases": [
+    "Full Stack Developer",
+    "SaaS Systems Engineer",
+    "React & Next.js",
+    "Node.js, NestJS & Laravel"
+  ],
+  "projects": [
+    {
+      "id": "tapytap",
+      "name": "TapyTap",
+      "status": "Live",
+      "domain": "tapytap.app",
+      "description": "NFC and QR digital business cards with a profile builder, lead capture, bookings, analytics and team workspaces. Built for MENA.",
+      "tech": [
+        "Next.js",
+        "NFC",
+        "QR Codes"
+      ]
+    },
+    {
+      "id": "diniqr",
+      "name": "DiniQR",
+      "status": "Live",
+      "domain": "diniqr.com",
+      "description": "QR-code menus and catalogs. Edit products live, take orders over WhatsApp, track customer behavior and sales.",
+      "tech": [
+        "Next.js",
+        "Cloudflare",
+        "NoSQL",
+        "QR Codes"
+      ]
+    },
+    {
+      "id": "commertex",
+      "name": "Commertex",
+      "status": "Completed",
+      "domain": "commertex.com",
+      "description": "Multi-tenant store builder. Merchants get a dashboard, products, orders, payments, shipping, analytics and custom domains.",
+      "tech": [
+        "React",
+        "PHP",
+        "Laravel",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "fashionhub",
+      "name": "Fashion Hub",
+      "status": "Live",
+      "domain": "fashionhub-uk.vercel.app",
+      "description": "UK streetwear storefront with a product catalog, size and colour variants, wishlist, cart and order tracking, priced in GBP.",
+      "tech": [
+        "Next.js",
+        "Vercel"
+      ]
+    },
+    {
+      "id": "homexa",
+      "name": "Homexa",
+      "status": "Live",
+      "domain": "homexa-scope.vercel.app",
+      "description": "Real-estate listings: search and filters, property pages, featured listings, user login.",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Tailwind CSS"
+      ]
+    }
+  ],
+  "tech_groups": [
+    [
+      "Frontend",
+      [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "shadcn/ui"
+      ]
+    ],
+    [
+      "Backend & API",
+      [
+        "Node.js",
+        "NestJS",
+        "tRPC",
+        "PHP",
+        "Laravel"
+      ]
+    ],
+    [
+      "Database & Data",
+      [
+        "PostgreSQL",
+        "MySQL",
+        "NoSQL",
+        "Prisma",
+        "Firebase",
+        "React Query"
+      ]
+    ],
+    [
+      "Infrastructure",
+      [
+        "Cloudflare",
+        "AWS",
+        "Azure",
+        "OCI",
+        "VPS",
+        "On-premises"
+      ]
+    ],
+    [
+      "Mobile",
+      [
+        "React Native",
+        "Flutter"
+      ]
+    ],
+    [
+      "Languages & Embedded",
+      [
+        "Python",
+        "Java",
+        "Embedded C",
+        "Raspberry Pi"
+      ]
+    ],
+    [
+      "Animation",
+      [
+        "GSAP",
+        "Motion"
+      ]
+    ]
+  ],
+  "buttons": [
+    {
+      "id": "portfolio",
+      "label": "Open my portfolio  ↗",
+      "primary": true
+    },
+    {
+      "id": "book",
+      "label": "Book a call"
+    }
+  ],
+  "theme": "electric-blue",
+  "icon_mode": "mono",
+  "themes": {
+    "electric-blue": {
+      "navy": "#0D1117",
+      "surface": "#161B22",
+      "border": "#30363D",
+      "deep": "#0B3D91",
+      "accent": "#007BFF",
+      "bright": "#168BFF",
+      "ice": "#58A6FF",
+      "white": "#FFFFFF",
+      "gray": "#8B949E",
+      "mid": "#0B1B38"
+    },
+    "ocean-teal": {
+      "navy": "#0A1315",
+      "surface": "#112126",
+      "border": "#24424A",
+      "deep": "#0B5D63",
+      "accent": "#0E9AA7",
+      "bright": "#14B8C4",
+      "ice": "#5EEAD4",
+      "white": "#FFFFFF",
+      "gray": "#8AA4A8",
+      "mid": "#0A2328"
+    },
+    "emerald": {
+      "navy": "#0A1210",
+      "surface": "#111C18",
+      "border": "#25402F",
+      "deep": "#065F46",
+      "accent": "#10B981",
+      "bright": "#34D399",
+      "ice": "#6EE7B7",
+      "white": "#FFFFFF",
+      "gray": "#8BA398",
+      "mid": "#0A2018"
+    },
+    "amber": {
+      "navy": "#0F0D0A",
+      "surface": "#1A1712",
+      "border": "#3F3524",
+      "deep": "#7C4A03",
+      "accent": "#F59E0B",
+      "bright": "#FBBF24",
+      "ice": "#FCD34D",
+      "white": "#FFFFFF",
+      "gray": "#A39B8B",
+      "mid": "#1F1706"
+    },
+    "graphite": {
+      "navy": "#0E0F11",
+      "surface": "#18191C",
+      "border": "#34363B",
+      "deep": "#3A3F47",
+      "accent": "#9AA4B2",
+      "bright": "#C2CAD6",
+      "ice": "#E2E8F0",
+      "white": "#FFFFFF",
+      "gray": "#8B9099",
+      "mid": "#15171A"
+    }
+  },
+  "icon_slugs": {
+    "React": "react",
+    "Next.js": "nextdotjs",
+    "TypeScript": "typescript",
+    "Vite": "vite",
+    "Tailwind CSS": "tailwindcss",
+    "shadcn/ui": "shadcnui",
+    "Node.js": "nodedotjs",
+    "tRPC": "trpc",
+    "PHP": "php",
+    "Laravel": "laravel",
+    "PostgreSQL": "postgresql",
+    "MySQL": "mysql",
+    "Prisma": "prisma",
+    "Firebase": "firebase",
+    "React Query": "reactquery",
+    "Cloudflare": "cloudflare",
+    "React Native": "react",
+    "GSAP": "gsap",
+    "Motion": null,
+    "NestJS": "nestjs",
+    "Flutter": "flutter",
+    "Python": "python",
+    "Java": "openjdk",
+    "Embedded C": "c",
+    "Raspberry Pi": "raspberrypi",
+    "AWS": null,
+    "Azure": null,
+    "OCI": null,
+    "VPS": null,
+    "On-premises": null,
+    "NoSQL": null,
+    "NFC": null,
+    "Vercel": "vercel"
+  },
+  "availability": "Available for freelance & remote work",
+  "links": [
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "handle": "moamenmansour.vercel.app",
+      "slug": null,
+      "letter": "M"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "moamenmansouurr",
+      "slug": "github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/moamenmansouurr",
+      "slug": null,
+      "letter": "in"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "moamenmansouuurr@gmail.com",
+      "slug": "gmail"
+    },
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp",
+      "handle": "message me",
+      "slug": "whatsapp"
+    },
+    {
+      "id": "cal",
+      "label": "Book a call",
+      "handle": "cal.com/moamenmansouurr",
+      "slug": "caldotcom"
+    }
+  ],
+  "icon_letters": {
+    "AWS": "aws",
+    "Azure": "Az",
+    "OCI": "oci",
+    "VPS": "vps",
+    "On-premises": "on",
+    "NoSQL": "db",
+    "NFC": "nfc",
+    "QR Codes": "QR",
+    "Motion": "M"
+  }
+}
